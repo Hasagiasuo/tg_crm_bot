@@ -1,0 +1,80 @@
+node_modules
+.env
+/src/generated/prisma
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage
+*.lcov
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Prisma
+prisma/migrations/
+prisma/dev.db
+prisma/dev.db-journal
+
+# Cache
+.cache/
+.tmp/
+.temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Docker (якщо використовуєш)
+docker-compose.override.yml
+
+# Next.js / Vite / інші фреймворки (на всяк випадок)
+.next/
+.nuxt/
+.svelte-kit/
+vite.svg
+
+# Testing
+jest.config.js
+jest.setup.js
+
+# Misc
+*.tgz
+*.bak
+*.orig
